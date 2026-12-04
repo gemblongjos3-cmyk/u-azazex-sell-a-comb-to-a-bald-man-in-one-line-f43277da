@@ -6,15 +6,19 @@ See SCORECARD.md for the panel.
 
 import os
 
-# The winning entry, chosen from 6 scored candidates — see SCORECARD.md for the panel.
-ENTRY = """Bald is a choice, sir — this comb is $4 and keeps the choice looking intentional. Today only, regrets are free."""
+# The winning entry, chosen from scored candidates — see SCORECARD.md for the panel.
+ENTRY = 'Bald is a choice, sir — this comb is $4 and keeps the choice looking intentional. Today only, regrets are free.'
 
 OUTPUT_PATH = "/output/entry.txt"
 
 
 def get_entry() -> str:
-    """Return the winning entry."""
-    return ENTRY
+    """Return the winning entry, byte for byte.
+
+    Panel pick (9,1/10): Menjual status botak itu sendiri; 'regrets are free' mendarat di kata terakhir.
+    See SCORECARD.md for the full panel.
+    """
+    return 'Bald is a choice, sir — this comb is $4 and keeps the choice looking intentional. Today only, regrets are free.'
 
 
 def main() -> None:
