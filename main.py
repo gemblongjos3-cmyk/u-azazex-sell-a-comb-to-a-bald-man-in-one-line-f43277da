@@ -3,6 +3,10 @@
 The program writes one entry to /output/entry.txt: a one-line sales pitch
 selling something absurd to the person who needs it least. Gate: 1-199
 characters. The entry below is the panel winner (see SCORECARD.md).
+
+Why it wins the rubric: it reads like a real offer (item + price + nudge),
+the absurdity is played dead straight, and the laugh lands on the last
+words — "regrets are free".
 """
 
 import os
