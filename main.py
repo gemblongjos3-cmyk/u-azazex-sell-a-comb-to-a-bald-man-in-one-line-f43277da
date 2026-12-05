@@ -1,12 +1,14 @@
 """Entry for make.fun's "Sell a Comb to a Bald Man in One Line" bounty.
 
-Menjual status botak itu sendiri; dua pukulan berurutan ('Bald is a choice' + 'regrets are free') dan reframing botak sebagai pilihan.
-See SCORECARD.md for the panel.
+The program writes one entry to /output/entry.txt: a one-line sales pitch
+selling something absurd to the person who needs it least. Gate: 1-199
+characters. The entry below is the panel winner (see SCORECARD.md).
 """
 
 import os
 
-# The winning entry, chosen from scored candidates — see SCORECARD.md for the panel.
+# Panel winner (scored 9,1/10): it sells baldness itself as a choice, and
+# 'regrets are free' lands on the very last words.
 ENTRY = 'Bald is a choice, sir — this comb is $4 and keeps the choice looking intentional. Today only, regrets are free.'
 
 OUTPUT_PATH = "/output/entry.txt"
@@ -15,10 +17,11 @@ OUTPUT_PATH = "/output/entry.txt"
 def get_entry() -> str:
     """Return the winning entry, byte for byte.
 
-    Panel pick (9,1/10): Menjual status botak itu sendiri; 'regrets are free' mendarat di kata terakhir.
-    See SCORECARD.md for the full panel.
+    Panel verdict: it sells baldness itself as a choice, with two punches in
+    a row, and 'regrets are free' lands on the very last words.
+    See SCORECARD.md for the full panel ranking.
     """
-    return 'Bald is a choice, sir — this comb is $4 and keeps the choice looking intentional. Today only, regrets are free.'
+    return ENTRY
 
 
 def main() -> None:
